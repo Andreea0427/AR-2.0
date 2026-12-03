@@ -10,39 +10,37 @@
       <!-- Your custom marker -->
       <a-marker type="pattern" url="assets/pattern-1.patt">
         
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
-          
-          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
-          <a-entity rotation="-90 0 0">
-            
-            <!-- Main Text -->
-            <a-text value="Memorable" 
-                    align="center" 
-                    baseline= "bottom"
-                    font= "mozillavr"
-                    color="#1100FF" 
-                    scale="0.5 0.5 0.5"
-                    side="double">
-            </a-text>
-
-            <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="Friendships" 
-                    align="center" 
-                    baseline= "top"
-                    font= "mozillavr"
-                    color="#1100FF" 
-                    position="0 0 -0.05"
-                    scale="0.5 1 0.5"
-                    side="double">
-            </a-text>
-
-          </a-entity>
-          
-        </a-entity>
-
-      </a-marker>
+        <!-- MARKER 1: MEMORABLE FRIENDSHIPS -->
+        <a-marker type="pattern" url="assets/pattern-1.patt">
+    
+            <a-entity position="0 0.5 0"
+                      animation__float="property: position; from: 0 0.5 0; to: 0 0.9 0; dir: alternate; loop: true; dur: 1800; easing: easeInOutSine">
+    
+                <a-entity rotation="-90 0 0"
+                          animation__rotate="property: rotation; from: -90 0 0; to: -90 0 360; loop: true; dur: 12000; easing: linear">
+    
+                    <a-text value="Memorable"
+                            align="center"
+                            font="mozillavr"
+                            color="#FF69B4"
+                            scale="0.5 0.5 0.5"
+                            side="double"
+                            animation__pulse="property: scale; from: 0.5 0.5 0.5; to: 0.65 0.65 0.65; dir: alternate; loop: true; dur: 1000">
+                    </a-text>
+    
+                    <a-text value="Friendships"
+                            align="center"
+                            font="mozillavr"
+                            color="#B266FF"
+                            position="0 0 -0.05"
+                            scale="0.5 1 0.5"
+                            side="double"
+                            animation__glow="property: components.text.material.color; type: color; from: #B266FF; to: #FFB6D9; dir: alternate; loop: true; dur: 1600">
+                    </a-text>
+    
+                </a-entity>
+            </a-entity>
+        </a-marker>
 
       <!-- Your custom marker -->
       <a-marker type="pattern" url="assets/pattern-2.patt">
